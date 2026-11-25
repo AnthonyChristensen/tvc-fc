@@ -632,13 +632,37 @@
         "uuid": "69a26fd7-c168-408e-acb0-6b604b22b36e"
       }
     ],
-    "used_designators": "U1-10,Q1-3,#PWR1-57,D1,#FLG1-2,R1-14,J1-9,FB1,C1-18,L1-3,TP1-7",
+    "used_designators": "L2-3,D1,#PWR1-57,C3-18,R1-14,#FLG1-2,J1-4,J7-9,FB1,Q3,TP1-7,U4-5",
     "variants": []
   },
   "sheets": [
     [
       "69a26fd7-c168-408e-acb0-6b604b22b36e",
       "Root"
+    ],
+    [
+      "1dad99f1-9735-4604-88eb-4106e14bc83f",
+      "Power"
+    ],
+    [
+      "d89c5146-e143-470c-8891-a9d1c9ae0b9a",
+      "MCU"
+    ],
+    [
+      "e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff",
+      "Sensors"
+    ],
+    [
+      "c7a49ba3-7eca-429e-882d-c6b85d7608fc",
+      "Comms"
+    ],
+    [
+      "a470e4f2-ca9a-43f8-8a94-f48419d295da",
+      "Outputs"
+    ],
+    [
+      "95203bbd-e566-4749-aa0f-338a25bc7fa4",
+      "Connectors"
     ]
   ],
   "text_variables": {},
