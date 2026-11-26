@@ -632,7 +632,7 @@
         "uuid": "69a26fd7-c168-408e-acb0-6b604b22b36e"
       }
     ],
-    "used_designators": "U2,#PWR63,#PWR65-67,#PWR94-112,R18-20,C32-36",
+    "used_designators": "U2,#PWR63,#PWR65-67,#PWR94-131,J5-6,R18-21,C32-41,TP10-11",
     "variants": []
   },
   "sheets": [
