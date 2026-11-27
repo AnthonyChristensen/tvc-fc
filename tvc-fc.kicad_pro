@@ -244,7 +244,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|1524000|838200|a66bc29e-8b2c-4d94-8d87-a07258746f3f|97e32b78-fd0c-4dd3-a3a0-72b0dee34c97|/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff|/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff|/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f",
+        "BMP581 INT unused: tied to GND per Bosch datasheet 6.2; interrupt stays off"
+      ],
+      [
+        "pin_to_pin|1803400|546100|901639b1-22fc-4e2d-9ca9-7059ccb1950e|97e32b78-fd0c-4dd3-a3a0-72b0dee34c97|/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f|/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f|/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f",
+        "TPS62162 PG unused: tied to GND per TI datasheet 8.3.3"
+      ],
+      [
+        "pin_to_pin|533400|889000|2b391c35-6450-4971-8a5c-d2867765157a|7f4cd133-dfae-4f69-b957-f620ce72b96c|/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff|/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff|/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff",
+        "BMI088 SPI: SDO1 and SDO2 share MISO, Bosch datasheet Figure 8"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -716,7 +729,7 @@
         "uuid": "69a26fd7-c168-408e-acb0-6b604b22b36e"
       }
     ],
-    "used_designators": "#PWR160",
+    "used_designators": "#PWR160,#FLG9",
     "variants": []
   },
   "sheets": [
