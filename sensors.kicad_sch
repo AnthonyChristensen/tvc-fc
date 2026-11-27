@@ -1683,10 +1683,6 @@
 		(at 78.74 91.44)
 		(uuid "74bc4037-6945-4212-b837-ba2ebbf96906")
 	)
-	(no_connect
-		(at 152.4 83.82)
-		(uuid "d6b202ad-fc68-41d3-ba50-73318bfdfc1c")
-	)
 	(wire
 		(pts
 			(xy 179.07 77.47) (xy 181.61 77.47)
@@ -2558,6 +2554,84 @@
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff"
 					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07fd4494-db2f-4316-a75f-cd9f128e7546")
+		(property "Reference" "#PWR0160"
+			(at 158.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "177c7af5-0397-4eba-998d-f91979e8be72")
+		)
+		(instances
+			(project "tvc-fc"
+				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/e6078cf4-bc8d-4ebc-86b9-c8d5b48232ff"
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -3765,7 +3839,7 @@
 				)
 			)
 		)
-		(property "Value" "BMP388"
+		(property "Value" "BMP581"
 			(at 132.08 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3775,7 +3849,7 @@
 				)
 			)
 		)
-		(property "Footprint" "tvc-fc:BMP390_LGA-10_2x2mm"
+		(property "Footprint" "tvc-fc:BMP581_LGA-10_2x2mm"
 			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3787,7 +3861,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/docs/BMP390_datasheet.pdf"
+		(property "Datasheet" "${KIPRJMOD}/docs/BMP581_datasheet.pdf"
 			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3895,7 +3969,7 @@
 				(justify bottom)
 			)
 		)
-		(property "LCSC Part #" "C779278"
+		(property "LCSC Part #" "C5362283"
 			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
