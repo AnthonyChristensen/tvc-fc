@@ -2355,6 +2355,12 @@
 		)
 	)
 	(junction
+		(at 100.33 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f740aa2-7641-4afe-b3bd-43efd6fb9c23")
+	)
+	(junction
 		(at 128.27 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2598,6 +2604,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 92.71) (xy 101.6 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a8abdf-0727-494d-85cd-a3805208114e")
+	)
+	(wire
+		(pts
 			(xy 143.51 160.02) (xy 146.05 160.02)
 		)
 		(stroke
@@ -2605,6 +2621,16 @@
 			(type default)
 		)
 		(uuid "cbc431bc-1829-42c7-81e7-bb453369a081")
+	)
+	(wire
+		(pts
+			(xy 100.33 90.17) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc3809f2-4210-47e0-8242-06050e817bea")
 	)
 	(wire
 		(pts
@@ -2618,6 +2644,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 92.71) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5898700-c3a5-4c02-a065-cb2348bc305c")
+	)
+	(wire
+		(pts
 			(xy 143.51 154.94) (xy 146.05 154.94)
 		)
 		(stroke
@@ -2625,6 +2661,16 @@
 			(type default)
 		)
 		(uuid "eb4cb219-5374-4500-b083-a42d292d4a1a")
+	)
+	(label "GPS_RF"
+		(at 100.33 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83d5cbf8-d335-45ab-8f7d-fd6ec43ca0e2")
 	)
 	(global_label "USART1_TX"
 		(shape input)
@@ -3129,7 +3175,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 104.14 92.71 0)
+		(at 106.68 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3139,7 +3185,7 @@
 		(dnp no)
 		(uuid "0ca5b289-e036-48e6-be6d-32f87f5bdffb")
 		(property "Reference" "J5"
-			(at 105.41 90.17 0)
+			(at 107.95 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3150,7 +3196,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 106.68 92.71 0)
+			(at 107.95 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3161,7 +3207,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3172,7 +3218,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3183,7 +3229,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3194,7 +3240,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3205,7 +3251,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +3262,7 @@
 			)
 		)
 		(property "LCSC Part #" "C88374"
-			(at 104.14 92.71 0)
+			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4021,7 +4067,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 104.14 97.79 90)
+		(at 106.68 97.79 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4031,7 +4077,7 @@
 		(dnp no)
 		(uuid "407099df-cb8a-4bbe-ad7d-7b12a29a1626")
 		(property "Reference" "#PWR0116"
-			(at 110.49 97.79 0)
+			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4042,7 +4088,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 97.79 90)
+			(at 109.22 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4053,7 +4099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 97.79 0)
+			(at 106.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4064,7 +4110,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 97.79 0)
+			(at 106.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4075,7 +4121,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 104.14 97.79 0)
+			(at 106.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
