@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +60,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|104796292|106125000|09041d26-afae-4acb-8bd4-053e9fcf8820|56fab7a0-f1a4-440f-9e7b-0fcbf8e495a1",
+          ""
+        ],
+        [
+          "courtyards_overlap|186937375|106405000|649a5ff0-1d9e-46b1-8950-a3b40c262b9f|8a53ca9a-096c-4da7-a7b0-d1a6b2427b1e",
+          ""
+        ],
+        [
+          "starved_thermal|158470000|142100000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|f1a79fe1-16b4-439d-95ee-9238c0a59aa1|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|159220000|137920000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|ee26759a-162b-45cc-adf0-e6c8c927a750|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -146,7 +163,7 @@
         "min_track_width": 0.1,
         "min_via_annular_width": 0.13,
         "min_via_diameter": 0.45,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -231,6 +248,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.2
         },
         {
           "diameter": 0.6,
@@ -629,7 +650,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "C:/Users/antho/Downloads/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -837,7 +858,7 @@
         "uuid": "69a26fd7-c168-408e-acb0-6b604b22b36e"
       }
     ],
-    "used_designators": "",
+    "used_designators": "3V3_SENSE1,GND1-2,VBAT1,+5V1,+3V3_MCU1,PYRO_V1,MCU_V1,3V3_S1,3V3_M1,BOOT1",
     "variants": []
   },
   "sheets": [

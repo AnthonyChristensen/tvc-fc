@@ -1,0 +1,4 @@
+(version 1)
+(rule "J13 J14 single spoke"
+   (condition "A.memberOfFootprint('J13') || A.memberOfFootprint('J14')")
+   (constraint min_resolved_spokes 1))

@@ -1582,8 +1582,12 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0.635 5.715 0)
+			(jumper_pin_groups
+				("1" "6")
+				("3" "4")
+			)
+			(property "Reference" "U6"
+				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1594,7 +1598,7 @@
 				)
 			)
 			(property "Value" "USBLC6-2SC6"
-				(at 0.635 3.81 0)
+				(at -16.51 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1630,6 +1634,52 @@
 				)
 			)
 			(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C7519"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" "                                  USB ESD Protection"
+				(at -26.67 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify bottom)
+				)
+			)
+			(property "KLC_S3.3" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "KLC_S4.1" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3679,6 +3729,10 @@
 		)
 		(instances
 			(project "tvc-fc"
+				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
+					(reference "J12")
+					(unit 1)
+				)
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/95203bbd-e566-4749-aa0f-338a25bc7fa4"
 					(reference "J12")
 					(unit 1)

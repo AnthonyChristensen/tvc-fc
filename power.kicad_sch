@@ -3314,13 +3314,19 @@
 		(uuid "ab7684b7-f2b4-4c93-a1a0-a428c3b8a417")
 	)
 	(junction
+		(at 52.07 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9a25b33-5089-428d-a28e-1fde2ec2f83d")
+	)
+	(junction
 		(at 124.46 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba3f0e8d-63d8-4fe7-a8de-3182fd83ecbd")
 	)
 	(junction
-		(at 223.52 49.53)
+		(at 232.41 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8ca48d8-11a4-4790-92a2-89e72d837c46")
@@ -3356,7 +3362,7 @@
 		(uuid "e6f87cf0-df88-420d-96ea-5eb21e2a08bc")
 	)
 	(junction
-		(at 228.6 49.53)
+		(at 237.49 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0e022f3-8492-4bd9-b18a-824945771c96")
@@ -3513,7 +3519,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 49.53) (xy 223.52 49.53)
+			(xy 231.14 49.53) (xy 232.41 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3623,7 +3629,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 85.09) (xy 54.61 85.09)
+			(xy 49.53 85.09) (xy 52.07 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3633,7 +3639,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 49.53) (xy 228.6 49.53)
+			(xy 232.41 49.53) (xy 237.49 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3653,7 +3659,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 49.53) (xy 229.87 49.53)
+			(xy 237.49 49.53) (xy 238.76 49.53)
 		)
 		(stroke
 			(width 0)
@@ -3710,6 +3716,16 @@
 			(type default)
 		)
 		(uuid "dad9f38e-2d28-4532-ba8a-6cc2914aa093")
+	)
+	(wire
+		(pts
+			(xy 52.07 85.09) (xy 54.61 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df96d436-b747-4045-b5d3-137b0c504b00")
 	)
 	(wire
 		(pts
@@ -3894,7 +3910,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01f912c9-fe40-4cb8-b8e4-e97dbf52d51f")
-		(property "Reference" "TP7"
+		(property "Reference" "GND2"
 			(at 231.14 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,13 +3987,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 232.41 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "121f8c96-01ac-4585-8d7c-a93408de855e")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP7")
+					(reference "GND2")
 					(unit 1)
 				)
 			)
@@ -4592,7 +4619,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 46.99 92.71 0)
+		(at 27.94 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4602,7 +4629,7 @@
 		(dnp no)
 		(uuid "2220948f-208e-4ea8-913e-57672bf36852")
 		(property "Reference" "#FLG07"
-			(at 46.99 90.805 0)
+			(at 27.94 86.995 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4613,7 +4640,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 46.99 88.9 0)
+			(at 27.94 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4623,7 +4650,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4634,7 +4661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4645,7 +4672,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6179,7 +6206,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 57.15 0)
+		(at 232.41 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6189,7 +6216,7 @@
 		(dnp no)
 		(uuid "519e93ce-9eb4-4f26-ae9c-c795f4a50e61")
 		(property "Reference" "#PWR035"
-			(at 223.52 63.5 0)
+			(at 232.41 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6200,7 +6227,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 60.325 0)
+			(at 232.41 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6210,7 +6237,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 57.15 0)
+			(at 232.41 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6221,7 +6248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 57.15 0)
+			(at 232.41 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,7 +6259,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 57.15 0)
+			(at 232.41 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6302,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54C"
+		(property "Value" "PMEG4005CT"
 			(at 161.29 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6319,7 +6346,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2135"
+		(property "LCSC Part #" "C552889"
 			(at 166.37 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +6432,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3401A"
+		(property "Value" "AONR21357"
 			(at 76.2 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6416,7 +6443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "tvc-fc:AONR21357_DFN-8-1EP_3x3mm"
 			(at 73.025 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6429,7 +6456,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+		(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AONR21357.pdf"
 			(at 74.93 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6441,7 +6468,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+		(property "Description" "−30 V P-MOSFET, 12.3 mΩ at −4.5 V, DFN 3x3"
 			(at 71.12 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6452,7 +6479,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C15127"
+		(property "LCSC Part #" "C431196"
 			(at 71.12 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6623,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 228.6 53.34 0)
+		(at 237.49 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6606,7 +6633,7 @@
 		(dnp no)
 		(uuid "5601212b-24fc-4eff-a610-0a7882667392")
 		(property "Reference" "C11"
-			(at 228.6 51.435 0)
+			(at 237.49 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6617,7 +6644,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 234.95 55.245 0)
+			(at 243.84 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6628,7 +6655,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 229.5652 57.15 0)
+			(at 238.4552 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6639,7 +6666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 53.34 0)
+			(at 237.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6650,7 +6677,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 228.6 53.34 0)
+			(at 237.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6661,7 +6688,7 @@
 			)
 		)
 		(property "LCSC Part #" "C14663"
-			(at 228.6 53.34 0)
+			(at 237.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6699,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 228.6 53.34 0)
+			(at 237.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,7 +6710,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 228.6 53.34 0)
+			(at 237.49 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6815,8 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 219.71 49.53 90)
+		(at 228.6 49.53 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6798,7 +6826,7 @@
 		(dnp no)
 		(uuid "5969105b-e976-4039-85a8-9b2512671c61")
 		(property "Reference" "FB1"
-			(at 222.885 48.26 90)
+			(at 225.425 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6818,7 +6846,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 219.71 51.308 90)
+			(at 228.6 51.308 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6829,7 +6857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 49.53 0)
+			(at 228.6 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6840,7 +6868,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 219.71 49.53 0)
+			(at 228.6 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6851,7 +6879,7 @@
 			)
 		)
 		(property "LCSC Part #" "C85833"
-			(at 219.71 49.53 90)
+			(at 228.6 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6862,7 +6890,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 219.71 49.53 90)
+			(at 228.6 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +6901,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 219.71 49.53 90)
+			(at 228.6 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5994fe77-1bfe-4e73-8573-b38be78ed2de")
-		(property "Reference" "TP3"
+		(property "Reference" "+5V1"
 			(at 193.04 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6986,13 +7014,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 194.31 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d5ef5b73-ddcb-473c-ae7f-82ff9d367fba")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP3")
+					(reference "+5V1")
 					(unit 1)
 				)
 			)
@@ -7076,6 +7115,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 52.07 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c542196-04ca-4c13-b3b3-bd50128a5408")
+		(property "Reference" "R35"
+			(at 54.61 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 54.61 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 50.292 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 52.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C4190"
+			(at 52.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4ef6973-e982-475e-9436-234687b4f02b")
+		)
+		(pin "2"
+			(uuid "59641fcf-101c-4a68-99c6-ec66ca3af1b1")
+		)
+		(instances
+			(project "tvc-fc"
+				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 204.47 83.82 180)
 		(unit 1)
@@ -7086,8 +7218,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e3173e8-f951-4804-bcd7-a12fd51eddd1")
-		(property "Reference" "TP4"
-			(at 203.2 88.9 0)
+		(property "Reference" "+3V3"
+			(at 201.93 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7163,13 +7295,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 204.47 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3af41f79-c1cd-4948-b4b9-a991cd2e4401")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP4")
+					(reference "+3V3")
 					(unit 1)
 				)
 			)
@@ -7568,8 +7711,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7025868f-ffdd-4d07-a5f2-50e84eea3ddb")
-		(property "Reference" "TP5"
-			(at 212.09 88.9 0)
+		(property "Reference" "3V3_SENSE1"
+			(at 209.55 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7645,13 +7788,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 213.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "378af9af-c247-4487-88cb-3d93ef99a18a")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP5")
+					(reference "3V3_SENSE1")
 					(unit 1)
 				)
 			)
@@ -7923,6 +8077,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 52.07 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78b311b2-ce71-470e-932a-78a8e81d4af3")
+		(property "Reference" "#PWR095"
+			(at 52.07 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.975 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a6c5a84-de42-412f-a37a-20328a62ccff")
+		)
+		(instances
+			(project "tvc-fc"
+				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 76.2 82.55 0)
 		(unit 1)
@@ -8045,7 +8277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c2e656e-87db-414b-9a8b-a905b31802fb")
-		(property "Reference" "TP6"
+		(property "Reference" "GND1"
 			(at 222.25 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8122,13 +8354,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 223.52 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "83299260-19b4-4f9e-a861-af492c60dc8d")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP6")
+					(reference "GND1")
 					(unit 1)
 				)
 			)
@@ -8145,7 +8388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d3b9843-e67b-4499-8a96-36fa5d86b29e")
-		(property "Reference" "TP2"
+		(property "Reference" "PYRO_V1"
 			(at 184.15 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8222,13 +8465,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 185.42 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67ee8ff2-d22c-4216-8a14-ce3e57357db8")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP2")
+					(reference "PYRO_V1")
 					(unit 1)
 				)
 			)
@@ -8859,7 +9113,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 46.99 92.71 270)
+		(at 27.94 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8869,7 +9123,7 @@
 		(dnp no)
 		(uuid "8fcddbe9-20f0-404a-b950-5c55e786038b")
 		(property "Reference" "#PWR061"
-			(at 43.18 92.71 0)
+			(at 24.13 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8880,7 +9134,7 @@
 			)
 		)
 		(property "Value" "PYRO_V"
-			(at 49.53 92.71 90)
+			(at 30.48 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8891,7 +9145,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8902,7 +9156,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8913,7 +9167,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8924,7 +9178,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 46.99 92.71 0)
+			(at 27.94 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8948,7 +9202,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 223.52 53.34 0)
+		(at 232.41 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8958,7 +9212,7 @@
 		(dnp no)
 		(uuid "90e28268-d667-4de6-84b1-3d7a7c14a65a")
 		(property "Reference" "C12"
-			(at 223.52 51.435 0)
+			(at 232.41 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8969,7 +9223,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 223.52 55.245 0)
+			(at 232.41 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8980,7 +9234,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 224.4852 57.15 0)
+			(at 233.3752 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8991,7 +9245,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 53.34 0)
+			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9002,7 +9256,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 223.52 53.34 0)
+			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9013,7 +9267,7 @@
 			)
 		)
 		(property "LCSC Part #" "C15850"
-			(at 223.52 53.34 0)
+			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9024,7 +9278,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 223.52 53.34 0)
+			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9035,7 +9289,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 223.52 53.34 0)
+			(at 232.41 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9251,7 +9505,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 217.17 49.53 90)
+		(at 226.06 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9261,7 +9515,7 @@
 		(dnp no)
 		(uuid "96a2b95b-a0c6-49ed-ad18-0a8241629af9")
 		(property "Reference" "#PWR036"
-			(at 220.98 49.53 0)
+			(at 229.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9272,7 +9526,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 216.535 51.435 90)
+			(at 225.425 51.435 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9283,7 +9537,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 49.53 0)
+			(at 226.06 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9294,7 +9548,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 49.53 0)
+			(at 226.06 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9305,7 +9559,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 217.17 49.53 0)
+			(at 226.06 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9329,7 +9583,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 228.6 57.15 0)
+		(at 237.49 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9339,7 +9593,7 @@
 		(dnp no)
 		(uuid "97d94dba-7a77-4dbc-8aa9-fe31fe02c21b")
 		(property "Reference" "#PWR034"
-			(at 228.6 63.5 0)
+			(at 237.49 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9350,7 +9604,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 228.6 60.325 0)
+			(at 237.49 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9360,7 +9614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 57.15 0)
+			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9371,7 +9625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 57.15 0)
+			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9382,7 +9636,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 57.15 0)
+			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11969,7 +12223,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 229.87 49.53 270)
+		(at 238.76 49.53 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11979,7 +12233,7 @@
 		(dnp no)
 		(uuid "cba85d39-d9d9-4010-a3ce-362678a2633c")
 		(property "Reference" "#PWR052"
-			(at 226.06 49.53 0)
+			(at 234.95 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11990,7 +12244,7 @@
 			)
 		)
 		(property "Value" "3V3_SENS"
-			(at 231.775 48.26 90)
+			(at 240.665 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12001,7 +12255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 49.53 0)
+			(at 238.76 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12012,7 +12266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 49.53 0)
+			(at 238.76 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12023,7 +12277,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 229.87 49.53 0)
+			(at 238.76 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13209,7 +13463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec31ac40-fd05-4744-a7c2-aa2bca7e60b1")
-		(property "Reference" "TP1"
+		(property "Reference" "VBAT1"
 			(at 173.99 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13286,13 +13540,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd27c03f-538f-49dd-b5e4-d3f12019e4b9")
 		)
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "TP1")
+					(reference "VBAT1")
 					(unit 1)
 				)
 			)
