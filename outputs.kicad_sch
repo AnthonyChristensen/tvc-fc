@@ -6088,6 +6088,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "180"
+			(at 31.75 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "KLC_S3.3" ""
 			(at 31.75 49.53 0)
 			(hide yes)
@@ -7516,6 +7527,17 @@
 			)
 		)
 		(property "LCSC Part #" "C94599"
+			(at 64.77 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "270"
 			(at 64.77 80.01 0)
 			(hide yes)
 			(show_name no)

@@ -8519,7 +8519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e76c389f-684d-43f9-93cf-6abecd1560ad")
-		(property "Reference" "BOOT1"
+		(property "Reference" "BOOT0"
 			(at 125.73 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8613,7 +8613,7 @@
 		(instances
 			(project "tvc-fc"
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/d89c5146-e143-470c-8891-a9d1c9ae0b9a"
-					(reference "BOOT1")
+					(reference "BOOT0")
 					(unit 1)
 				)
 			)

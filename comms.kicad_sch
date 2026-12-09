@@ -3143,6 +3143,28 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 106.68 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" "-0.76,0"
+			(at 106.68 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bc9b2e3-852a-4ad1-bcac-acbd61632e4a")
 		)
@@ -4851,6 +4873,17 @@
 			)
 		)
 		(property "LCSC Part #" "C19723909"
+			(at 151.13 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "90"
 			(at 151.13 101.6 0)
 			(hide yes)
 			(show_name no)

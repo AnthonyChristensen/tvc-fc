@@ -3048,6 +3048,17 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "90"
+			(at 137.16 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Function" "                                  USB ESD Protection"
 			(at 110.49 74.93 0)
 			(show_name no)
@@ -3676,6 +3687,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" "0,1.57"
+			(at 80.01 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B8"
 			(uuid "f48717af-da38-462a-a2f4-e330e8793458")
 		)
@@ -3729,10 +3751,6 @@
 		)
 		(instances
 			(project "tvc-fc"
-				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/1dad99f1-9735-4604-88eb-4106e14bc83f"
-					(reference "J12")
-					(unit 1)
-				)
 				(path "/69a26fd7-c168-408e-acb0-6b604b22b36e/95203bbd-e566-4749-aa0f-338a25bc7fa4"
 					(reference "J12")
 					(unit 1)

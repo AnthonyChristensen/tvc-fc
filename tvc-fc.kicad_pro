@@ -70,11 +70,11 @@
           ""
         ],
         [
-          "starved_thermal|158470000|142100000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|f1a79fe1-16b4-439d-95ee-9238c0a59aa1|F.Cu",
+          "starved_thermal|158440000|142300000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|f1a79fe1-16b4-439d-95ee-9238c0a59aa1|F.Cu",
           ""
         ],
         [
-          "starved_thermal|159220000|137920000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|ee26759a-162b-45cc-adf0-e6c8c927a750|F.Cu",
+          "starved_thermal|159190000|138120000|dde4a580-5bd9-4617-ad7f-71363a1e03e7|ee26759a-162b-45cc-adf0-e6c8c927a750|F.Cu",
           ""
         ]
       ],
@@ -858,7 +858,7 @@
         "uuid": "69a26fd7-c168-408e-acb0-6b604b22b36e"
       }
     ],
-    "used_designators": "3V3_SENSE1,GND1-2,VBAT1,+5V1,+3V3_MCU1,PYRO_V1,MCU_V1,3V3_S1,3V3_M1,BOOT1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
